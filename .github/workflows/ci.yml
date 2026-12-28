@@ -1,0 +1,29 @@
+name: CI Smoke Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-calc fonts-dejavu-core
+          python3 -m pip install --quiet pillow openpyxl reportlab
+      - name: Run deterministic smoke and formula parity tests
+        run: python3 -m unittest discover -s tests -v

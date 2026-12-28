@@ -1,0 +1,9 @@
+# PayParity EU Kit
+
+> 100% browser-only anonymised CSV gender pay-gap analyser for Directive (EU) 2023/970 Article 9.
+
+- Tool: https://trainstanding272.github.io/pay-parity-eu-kit/
+- Offline 5-sheet Excel Pack (£24.99): https://gumroad.com/l/eu-pay-transparency-2023-970-gap-analyser-pack
+- Support: https://github.com/TrainStanding272/pay-parity-eu-kit/issues
+
+Zero server uploads, zero PII, non-legal planning utility.

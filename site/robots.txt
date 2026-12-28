@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trainstanding272.github.io/pay-parity-eu-kit/sitemap.xml

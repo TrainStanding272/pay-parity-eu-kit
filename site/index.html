@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PayParity EU Kit — Free Browser-Only EU 2023/970 Gender Pay Gap Analyser</title>
+  <meta name="description" content="100% browser-only anonymised CSV gender pay-gap analyser for Directive (EU) 2023/970 Article 9. Computes mean/median gaps, variable pay, quartiles, and >=5% joint pay assessment triggers. Zero uploads.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="./">PayParity <span>EU Kit</span></a>
+      <a class="btn btn-primary" href="https://gumroad.com/l/eu-pay-transparency-2023-970-gap-analyser-pack?utm_source=github_pages&amp;utm_medium=web_tool&amp;utm_campaign=pay_parity_eu_mvp" target="_blank" rel="noopener noreferrer">Get Excel Pack (£24.99)</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>EU Pay Transparency 2023/970 Art. 9 Gender Pay Gap Analyser</h1>
+      <p>Drop an anonymised payroll CSV (<code>employee_id,gender,job_category,base_pay,variable_pay</code>) to compute mean/median pay gaps, complementary variable pay gaps, Q1–Q4 pay quartiles, and automatic <strong>&ge;5% category triggers</strong> with the Art. 10 6-month joint pay assessment remedy window. Runs 100% locally in your browser — zero server uploads, zero PII.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Anonymised CSV Input</h2>
+      <div class="toolbar">
+        <input type="file" id="csv-file" accept=".csv,text/csv" style="max-width:260px;">
+        <button class="btn btn-secondary" type="button" id="btn-sample">Load Anonymised Sample CSV</button>
+      </div>
+      <label for="csv-input">Paste anonymised CSV rows (no names, emails, or personal IDs)</label>
+      <textarea id="csv-input" rows="9"></textarea>
+      <div class="toolbar" style="margin-top:12px;">
+        <button class="btn btn-primary" type="button" id="btn-analyse">Run Art. 9 Analysis</button>
+        <button class="btn btn-secondary" type="button" id="btn-export-csv">Export Report CSV</button>
+        <button class="btn btn-secondary" type="button" id="btn-export-json">Export Report JSON</button>
+      </div>
+    </section>
+
+    <section class="card" id="results-card">
+      <h2>2. Article 9 Compliance Summary</h2>
+      <div id="alert-banner"></div>
+      <div id="kpi-row" class="kpi-row"></div>
+      <h3>Pay Quartiles (Q1 Lowest &ndash; Q4 Highest)</h3>
+      <div id="quartiles-table"></div>
+      <h3>Job Category Breakdown (&ge;5% Trigger Check)</h3>
+      <div id="category-table"></div>
+    </section>
+
+    <section class="card">
+      <h2>Need the Full Offline HR &amp; Payroll Excel Pack?</h2>
+      <p style="color:var(--muted);">Upgrade to the macro-free 5-sheet Excel workbook (£24.99 one-off): Art. 4 equal-value job-evaluation register, Art. 9 quartile calculator, category gap audit with 6-month remedy tracker, Art. 7 employee pay-info request log (2-month deadline), and Quick-Start PDF guide.</p>
+      <a class="btn btn-primary" href="https://gumroad.com/l/eu-pay-transparency-2023-970-gap-analyser-pack?utm_source=github_pages&amp;utm_medium=web_tool&amp;utm_campaign=pay_parity_eu_mvp" target="_blank" rel="noopener noreferrer">Get the PayParity EU Excel Pack (£24.99)</a>
+    </section>
+  </main>
+
+  <footer class="container disclaimer">
+    <p><strong>Non-Legal Disclaimer:</strong> PayParity EU Kit is an informational planning tool only and does not constitute legal, HR, or regulatory advice. Verify national transposition rules under Directive (EU) 2023/970 before formal reporting.</p>
+    <p>Zero server uploads &bull; Zero PII &bull; Zero cookies &bull; Support: <a href="https://github.com/TrainStanding272/pay-parity-eu-kit/issues">GitHub Issues</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

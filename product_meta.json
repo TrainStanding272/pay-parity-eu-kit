@@ -1,0 +1,19 @@
+{
+  "brand": "PayParity EU Kit",
+  "slug": "eu-pay-transparency-2023-970-gap-analyser-pack",
+  "name": "EU Pay Transparency 2023/970 Art. 9 Gap Analyser and Equal-Value Pack",
+  "price_pence": 2499,
+  "currency": "gbp",
+  "category": "business-and-money/accounting",
+  "tags": [
+    "pay transparency",
+    "eu directive",
+    "gender pay gap",
+    "hr compliance",
+    "excel pack"
+  ],
+  "custom_summary": "Browser-only CSV analyser and macro-free 5-sheet Excel pack for Directive (EU) 2023/970 Article 9 gender pay gap reporting. Covers pay quartiles, variable pay, 5% joint assessment triggers, and Art. 7 requests.",
+  "custom_receipt_text": "Thank you for buying PayParity EU Kit. Unzip the pack for the macro-free Excel workbook and Quick-Start PDF guide. For bug reports or support, open an issue at https://github.com/TrainStanding272/pay-parity-eu-kit/issues.",
+  "support_url": "https://github.com/TrainStanding272/pay-parity-eu-kit/issues",
+  "site_url": "https://trainstanding272.github.io/pay-parity-eu-kit/"
+}

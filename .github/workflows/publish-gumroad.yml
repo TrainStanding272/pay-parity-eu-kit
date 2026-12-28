@@ -1,0 +1,32 @@
+name: Publish Gumroad Listing
+
+on:
+  workflow_dispatch:
+    inputs:
+      draft_only:
+        description: "Stage listing as an unpublished draft"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install --quiet pillow openpyxl reportlab
+      - run: python3 scripts/build_pack.py
+      - env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          DRAFT_ONLY: ${{ inputs.draft_only }}
+        run: |
+          EXTRA=""
+          [ "${DRAFT_ONLY:-false}" = "true" ] && EXTRA="--draft-only"
+          python3 scripts/publish_gumroad.py $EXTRA

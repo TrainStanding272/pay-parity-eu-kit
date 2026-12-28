@@ -1,0 +1,12 @@
+dist/
+build/
+*.zip
+*.xlsx
+*.pdf
+*.mp4
+*.png
+*.srt
+node_modules/
+__pycache__/
+.venv/
+store-assets/
