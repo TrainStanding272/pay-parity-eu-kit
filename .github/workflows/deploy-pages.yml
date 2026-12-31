@@ -47,8 +47,17 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-      - name: Verify Live Page & Ping IndexNow
+      - name: Verify Live Page, Analytics & Ping IndexNow
+        env:
+          GOATCOUNTER_URL: ${{ vars.GOATCOUNTER_URL }}
         run: |
           sleep 15
           curl -fsSIL "${{ steps.deployment.outputs.page_url }}"
+          if [ -n "${GOATCOUNTER_URL:-}" ]; then
+            curl -fsSL "${{ steps.deployment.outputs.page_url }}" | grep -Fq "data-goatcounter=\"${GOATCOUNTER_URL}\""
+            GC_BASE="${GOATCOUNTER_URL%/count}/"
+            GC_CODE="$(curl -sS -o /dev/null -w "%{http_code}" "${GC_BASE}")"
+            echo "GoatCounter ${GC_BASE} -> HTTP ${GC_CODE}"
+            test "${GC_CODE}" != "404" -a "${GC_CODE}" != "000"
+          fi
           python3 scripts/indexnow_ping.py
