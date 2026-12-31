@@ -7,7 +7,7 @@ Repo-level rules for AI coding agents working in `TrainStanding272/pay-parity-eu
 - Support URL: `https://github.com/TrainStanding272/pay-parity-eu-kit/issues`.
 
 ## 2. Zero-PII & Security Guardrails
-- 100% client-side static tool (`site/`); anonymised CSV only, zero server upload, zero cookies, zero tracking, zero personal emails or external Drive/Docs/Sheets links.
+- 100% client-side static tool (`site/`); anonymised CSV only, zero server upload, zero cookies, privacy-first cookieless counts only, zero personal emails or external Drive/Docs/Sheets links.
 - Keep non-legal planning disclaimer visible on the site, PDF, workbook, and Gumroad listing.
 
 ## 3. Workbook & Formula Quality
