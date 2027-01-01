@@ -18,8 +18,9 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 API_BASE = "https://api.gumroad.com/v2"
 
 DESCRIPTION_HTML = (
-    "<p>100% browser-only anonymised CSV gender pay-gap analyser and macro-free 5-sheet Excel pack "
-    "for EU Pay Transparency Directive (EU) 2023/970 Article 9 reporting.</p>"
+    "<p><strong>Prepare your June 7, 2027 EU Pay Transparency Directive (2023/970) report from 2026 payroll "
+    "data without uploading employee PII.</strong> Compute all 7 Article 9 metrics and flag 5% category "
+    "triggers locally; full macro-free 5-sheet Excel &amp; Equal-Value Workbook (&pound;24.99).</p>"
     "<h3>What Is Included</h3>"
     "<ul>"
     "<li><strong>Dashboard:</strong> Overall mean/median base &amp; variable gaps, &ge;5% trigger count, and Art. 10 remedy alert.</li>"

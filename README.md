@@ -1,9 +1,9 @@
 # PayParity EU Kit
 
-Free 100% browser-only anonymised CSV gender pay-gap analyser for Directive (EU) 2023/970 Article 9 reporting. Zero server uploads, zero PII.
+Prepare your June 7, 2027 EU Pay Transparency Directive (2023/970) report from 2026 payroll data without uploading employee PII. Compute all 7 Article 9 metrics and flag 5% category triggers locally; full Excel workbook £24.99.
 
 - **Live tool:** https://trainstanding272.github.io/pay-parity-eu-kit/
-- **Companion Excel Pack (£24.99 one-off):** https://gumroad.com/l/eu-pay-transparency-2023-970-gap-analyser-pack
+- **Companion Excel & Equal-Value Workbook (£24.99 one-off):** https://gumroad.com/l/eu-pay-transparency-2023-970-gap-analyser-pack
 - **Support & issues:** https://github.com/TrainStanding272/pay-parity-eu-kit/issues
 
 ## Features
