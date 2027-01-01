@@ -12,7 +12,7 @@
     "hr compliance",
     "excel pack"
   ],
-  "custom_summary": "Browser-only CSV analyser and macro-free 5-sheet Excel pack for Directive (EU) 2023/970 Article 9 gender pay gap reporting. Covers pay quartiles, variable pay, 5% joint assessment triggers, and Art. 7 requests.",
+  "custom_summary": "Prepare your June 7, 2027 EU Pay Transparency Directive (2023/970) report from 2026 payroll data without uploading employee PII. Compute all 7 Article 9 metrics and flag 5% category triggers locally; full Excel workbook £24.99.",
   "custom_receipt_text": "Thank you for buying PayParity EU Kit. Unzip the pack for the macro-free Excel workbook and Quick-Start PDF guide. For bug reports or support, open an issue at https://github.com/TrainStanding272/pay-parity-eu-kit/issues.",
   "support_url": "https://github.com/TrainStanding272/pay-parity-eu-kit/issues",
   "site_url": "https://trainstanding272.github.io/pay-parity-eu-kit/"
