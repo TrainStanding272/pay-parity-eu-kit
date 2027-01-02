@@ -2,7 +2,6 @@
 
 - **Target:** README/guide target for GitHub Topics `eu-directive` & `pay-transparency`
 - **Site URL:** `https://trainstanding272.github.io/pay-parity-eu-kit/`
-- **Gumroad SKU:** `https://ukfinancetemplates1.gumroad.com/l/eu-pay-transparency-2023-970-gap-analyser-pack`
 - **Support:** `https://github.com/TrainStanding272/pay-parity-eu-kit/issues`
 
 ## Locked Blurb
